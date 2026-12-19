@@ -115,6 +115,7 @@ footer a{color:var(--acc);text-decoration:none}
 @media (prefers-color-scheme:dark){
   #rm-enroll select option,#rm-enroll option{color:#111 !important;background-color:#fff !important}
 }
+#rm-incompany select option{color:#111 !important;background-color:#fff !important}
 </style>
 </head><body>
 <!-- Google Tag Manager (noscript) -->
@@ -253,8 +254,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="rm-incompany" style="padding:56px 20px;">
 <div style="max-width:720px;margin:0 auto;border:1px solid rgba(128,128,128,.35);border-radius:8px;padding:34px 30px;">
 <div style="font-family:'Poppins',Arial,sans-serif;font-size:10px;letter-spacing:2.6px;text-transform:uppercase;opacity:.75;">Para tu institución</div>
-<h3 style="font-family:'Poppins',Arial,sans-serif;font-weight:600;font-size:22px;margin:10px 0 8px;">¿Este programa in-company?</h3>
-<p style="font-family:'Lora',Georgia,serif;font-size:15px;line-height:1.65;margin:0 0 24px;opacity:.9;">Agenda 20 minutos con desarrollo de negocio y arma el grupo para tu equipo: fechas, formato presencial o Virtual Live y propuesta económica.</p>
+<h3 style="font-family:'Poppins',Arial,sans-serif;font-weight:600;font-size:22px;margin:10px 0 8px;">¿Quieres venir con tu equipo?</h3>
+<p style="font-family:'Lora',Georgia,serif;font-size:15px;line-height:1.65;margin:0 0 24px;opacity:.9;">La conferencia es presencial, del 31 de marzo al 2 de abril de 2027, en la Ciudad de México. Agenda 20 minutos con desarrollo de negocio y te preparamos una propuesta económica con los lugares para tu grupo.</p>
 <form id="rm-incompany-form" onsubmit="return rmInCompany(event)" style="display:grid;gap:16px;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
 <input name="nombre" placeholder="Nombre" required autocomplete="given-name" style="width:100%;box-sizing:border-box;background:transparent;border:none;border-bottom:1px solid rgba(128,128,128,.55);padding:10px 2px;font-size:15px;color:inherit;font-family:'Lora',Georgia,serif;outline:none;">
@@ -268,6 +269,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
 <select name="participantes" required style="width:100%;box-sizing:border-box;background:transparent;border:none;border-bottom:1px solid rgba(128,128,128,.55);padding:10px 2px;font-size:15px;color:inherit;font-family:'Lora',Georgia,serif;outline:none;">
 <option value="" disabled selected>Participantes estimados</option>
+<option value="2 a 4">2 a 4</option>
 <option value="5 a 10">5 a 10</option>
 <option value="10 a 20">10 a 20</option>
 <option value="20 a 50">20 a 50</option>
